@@ -131,6 +131,12 @@ Please keep **all conversations in English** on our discourse forum, thanks!
 
 If you do not want to use the above option to keep in touch and well informed with announcements, you can also subscribe to the [new read-only mailing list on the official python.org mailman server](https://mail.python.org/mailman3/lists/obspy.python.org/). If you are using ObsPy we **strongly recommend** you join the discourse or at least the mailing list to stay informed. The mailing list will contain important changes and bug fixes and similar announcements only and thus is very low volume.
 
+#### Follow us on Mastodon
+
+If you're on Mastodon, throw us a follow there! :mammoth: 
+
+<a rel="me" href="https://fosstodon.org/@obspy"><img src="https://img.shields.io/mastodon/follow/109309284431089274?domain=https%3A%2F%2Ffosstodon.org&style=social" alt="Mastodon Follow" /></a>
+
 #### Follow us on Twitter
 
 For more frequent news and general information on Python in seismology/science, follow us on twitter!
