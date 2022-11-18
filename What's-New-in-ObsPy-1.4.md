@@ -15,12 +15,10 @@ Documentation and resources for this version can (as always) be found at: https:
 
 * [Supported Systems](#supported-systems)
 * [Updating ObsPy](#updating-obspy)
-* [Backwards Incompatible / Breaking Changes](#backwards-Incompatible--Breaking-Changes)
+* [Backwards Incompatible / Breaking Changes / Removals](#backwards-Incompatible--Breaking-Changes--Removals)
 * [New Deprecations](#new-deprecations)
-* [Notable Changes in Core Packages](#notable-changes-in-core-packages) 
-* [New Signal Processing Things](#new-signal-processing-things)
 * [Notable Changes in IO modules](#notable-changes-in-io-modules)
-* [Miscellaneous Notable Bug Fixes and Improvements](#miscellaneous-notable-bug-fixes-and-improvements)
+* [Notable Bug Fixes and Improvements](#notable-bug-fixes-and-improvements)
 * [Full Changelog](#full-changelog)
 
 ---
@@ -70,9 +68,11 @@ $ conda update -c conda-forge obspy pytest pytest-json-report
 
 ---
 
-### Backwards Incompatible / Breaking Changes
+### Backwards Incompatible / Breaking Changes / Removals
 
- * In response calculations, unknown units (e.g. "RAD/S" - radian per second) will now be reported as "undefined" to `evalresp` instead of "DIS" (displacement), which in the past led to a differentiation being added with default parameters (since default is `output="VEL"`). Now, when unknown units are in the response, `evalresp` should just calculate the response exactly as specified in the station metadata.
+ * In response calculations, unknown units (e.g. "RAD/S" - radian per second) will now be reported as "undefined" to `evalresp` instead of "DIS" (displacement), which in the past led to a differentiation being added with default parameters (since default is `output="VEL"`). Now, when unknown units are in the response, `evalresp` should just calculate the response exactly as specified in the station metadata. This should not affect most use cases at all, since usually units are known to `evalresp`.
+ * `obspy.clients.seishub` has been removed, since it is outdated and not even test servers have been running for years
+ * `obspy.db` has been removed, since it was mostly being used in discontinued seishub server
 
 ---
 
@@ -82,28 +82,29 @@ $ conda update -c conda-forge obspy pytest pytest-json-report
 
 ---
 
-### Notable Changes in Core Packages
-
- * ... 
-
----
-
-### New Signal Processing Things
-
- * ...
-
-
----
-
 ### Notable Changes in IO modules
 
- * ...
+ * `io.alsep`: New module for reading data from the Apollo missions stored in ALSEP format
+ * `io.nlloc`: fix reading seismic phases written by newer NonLinLoc version 7 and various fixes and improvements, see details in full changelog
+ * `io.nordic`: various fixes and improvements, see details in full changelog
+ * `io.sac`: new kwarg `keep_sac_header=True` that can be set to `False` to force a "fresh" SAC on output to SAC format and fix writing SACPZ with unset sensor elements in metadata
 
 ---
-###  Miscellaneous Notable Bug Fixes and Improvements 
 
-* ...
- 
+###  Notable Bug Fixes and Improvements 
+
+##### Bugs
+ * prevent memory leakage in very long running (realtime) applications by `Trace.stats.processing` growing without limitations
+ * fix map plots (Catalog, Inventory) when using custom settings for e.g. "projection" (these weren't properly passed through and thus ignored in last version)
+ * Baer picker: fix some crashes on certain libffi versions
+ * polarization analysis: fix calculation of timestamps as center of processed sliding window in some methods
+
+##### Improvements
+ * FDSN client: station bulk request can now use all valid options, like geographical constraints
+ * spectrogram: improve default parameters for input data with sampling rates much higher or lower than the most common values around 100 Hz
+ * coincidence trigger: performance improvements
+ * taup: many miscellaneous improvements, see full changelog for details
+
 ---
 
 ### Full Changelog
