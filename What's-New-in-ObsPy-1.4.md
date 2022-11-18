@@ -33,7 +33,6 @@ Python modules:
 * `NumPy`: 1.20.0 - 1.23.4
 * `SciPy`: 1.7.0 - 1.9.3
 * `matplotlib`: 3.3.0 - 3.6.2
-* `basemap`: **not supported anymore**
 * `cartopy`: 0.20.x - 0.21.0
 
 Supported Operating Systems:
