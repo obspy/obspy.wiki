@@ -87,6 +87,7 @@ $ conda update -c conda-forge obspy pytest pytest-json-report
  * `io.nlloc`: fix reading seismic phases written by newer NonLinLoc version 7 and various fixes and improvements, see details in full changelog
  * `io.nordic`: various fixes and improvements, see details in full changelog
  * `io.sac`: new kwarg `keep_sac_header=True` that can be set to `False` to force a "fresh" SAC on output to SAC format and fix writing SACPZ with unset sensor elements in metadata
+ * `io.seiscomp`: updated sc3ml schema files for various improvements reading sc3ml files
 
 ---
 
