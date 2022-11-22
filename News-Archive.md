@@ -1,5 +1,13 @@
 This is were older, outdated news items get archived.
 
+#### [Mar 10 2022] Release of ObsPy 1.3.0
+
+This is a major release with new features, bug fixes, and general improvements and we strongly recommend all users to update. Follow these link to learn more:
+
+* [[What's New in ObsPy 1.3|What's New in ObsPy 1.3]]
+* [Release Including Full Changelog](https://github.com/obspy/obspy/releases/tag/1.3.0)
+* [DOI: `10.5281/zenodo.6327346`](http://dx.doi.org/10.5281/zenodo.6327346)
+
 #### [Mar 6 2020] Release of ObsPy 1.2.0
 
 This is a major release with a lot of new features, bug fixes, and general improvements and we strongly recommend all users to update. Follow these link to learn more:
