@@ -1,3 +1,39 @@
+## ObsPy is currently not being packaged for Debian anymore
+
+Unfortunately, our packaging scripts stopped working at some point and debugging the packaging process was just getting too time consuming, so for the time being, Debian packaging for ObsPy is discontinued and thus the instructions below will not install a recent version of ObsPy.
+
+However, [it is trivial to extend the system Python with obspy simply using `/usr/bin/pip3` as user root](https://github.com/obspy/obspy/issues/3181#issuecomment-1282249982). Packages installed that way go into a different directory (`/usr/local/lib/python3.X/dist-packages`) from the packages installed with `apt` (`/usr/lib/python3.X/dist-packages`), so this is fairly clean and any additionally installed packages can easily be removed either with pip or if need be by simply deleting them from the filesystem.
+
+- install obspy dependencies with apt, so that as much as possible is installed as system packages
+
+```
+# hard dependencies
+root:~# apt-get install python3-pip python3-numpy python3-scipy python3-matplotlib python3-lxml python3-setuptools python3-sqlalchemy python3-decorator python3-requests
+# some more optional packages
+root:~# apt-get install python3-packaging python3-pyproj python3-pytest python3-geographiclib python3-cartopy python3-pyshp
+```
+
+- install obspy itself with pip
+
+```
+root:~# /usr/bin/pip3 install obspy
+# if planning to run our test suite, another package is needed (not packaged for Debian as of 2022/11
+root:~# /usr/bin/pip3 install pytest-json-report
+```
+
+Some screenshots for illustration:
+
+![Screenshot from 2022-10-18 13-16-45](https://user-images.githubusercontent.com/1842780/196418834-37df7a28-f275-4490-becd-d17342d3312e.png)
+![Screenshot from 2022-10-18 13-16-12](https://user-images.githubusercontent.com/1842780/196418838-b6ba30e6-4d24-4638-b12f-9bd9820b83ac.png)
+![Screenshot from 2022-10-18 13-16-59](https://user-images.githubusercontent.com/1842780/196418842-b116160e-34a4-419d-a7b0-2f5622d040c8.png)
+
+
+---
+
+---
+
+## The following is OUTDATED
+
 For installation add the ObsPy apt repository to your package manager by adding the following line to the file `/etc/apt/sources.list` (needs root privileges):
 ObsPy is packed for all Debian and Ubuntu releases which are still officially supported.
 Replace `$CODENAME` with the  codename of your [Debian](http://en.wikipedia.org/wiki/Debian#Releases)/[Ubuntu](http://en.wikipedia.org/wiki/Ubuntu_releases) release.
