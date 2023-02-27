@@ -221,6 +221,8 @@ Feel free to [add your own project to the list](https://github.com/obspy/obspy/w
    * [SeismoPlot](https://seismoplot.anvil.app) - A web tool has been plotting miniseed Time Series and Acceleration Response Spectrum for seismology. 
    * [ObsPlus](https://github.com/niosh-mining/obsplus) - A Pandas-centric ObsPy expansion pack.
    * [FrosPy](https://github.com/s-schneider/frospy) - A Python toolbox for Earth's free oscillations and normal modes.
+   * [PyGLImER](https://github.com/PyGLImER/PyGLImER) - A workflow to create a global database for Ps and Sp receiver function imaging of crustal and upper mantle discontinuties
+   * [SeisMIC](https://github.com/PeterMakus/SeisMIC) - A fast, easy, but yet adaptable module to compute, visualize, and process velocity changes from ambient seismic noise.
 
 #### miscellaneous..
 
