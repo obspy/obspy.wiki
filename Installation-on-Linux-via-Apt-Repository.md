@@ -4,6 +4,8 @@ Unfortunately, our packaging scripts stopped working at some point and debugging
 
 However, [it is trivial to extend the system Python with obspy simply using `/usr/bin/pip3` as user root](https://github.com/obspy/obspy/issues/3181#issuecomment-1282249982). Packages installed that way go into a different directory (`/usr/local/lib/python3.X/dist-packages`) from the packages installed with `apt` (`/usr/lib/python3.X/dist-packages`), so this is fairly clean and any additionally installed packages can easily be removed either with pip or if need be by simply deleting them from the filesystem.
 
+**Note** :warning: Starting with Debian 12 "bookworm" is [officially discouraging this simple approach](https://www.debian.org/releases/bookworm/amd64/release-notes/ch-information.en.html#python3-pep-668). It can still be done by passing the flag `--break-system-packages` (and that should still be fine, as long as obspy is strictly the only package installed and no dependencies are installed that might be present now or later via system packages) but other options are presented as well.
+
 - install obspy dependencies with apt, so that as much as possible is installed as system packages
 
 ```
