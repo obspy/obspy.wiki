@@ -137,12 +137,6 @@ If you're on Mastodon, throw us a follow there! :mammoth:
 
 <a rel="me" href="https://fosstodon.org/@obspy"><img src="https://img.shields.io/mastodon/follow/109309284431089274?domain=https%3A%2F%2Ffosstodon.org&style=social" alt="Mastodon Follow" /></a>
 
-#### Follow us on Twitter
-
-For more frequent news and general information on Python in seismology/science, follow us on twitter!
-
-[![Twitter Follow](https://img.shields.io/twitter/follow/obspy?style=social)](https://twitter.com/obspy/)
-
 #### Gitter Chat
 
 You can also get in touch with people in our gitter chat room: https://gitter.im/obspy/obspy
