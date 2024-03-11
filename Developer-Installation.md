@@ -25,23 +25,36 @@ You then want to checkout ObsPy locally with [`git*`](https://git-scm.com/). You
 #### Install obspy in [pip's "editable" mode](https://pip.pypa.io/en/stable/reference/pip_install/#editable-installs) 
 
 ```bash
-$ cd /directory/where/code/lives
+(obspy_dev) $ cd /directory/where/code/lives
 # Clone your own ObsPy fork!
-$ git clone https://github.com/YOUR_USERNAME/obspy.git
-$ cd obspy
+(obspy_dev) $ git clone https://github.com/YOUR_USERNAME/obspy.git
+(obspy_dev) $ cd obspy
 # Make sure you branch from the correct base branch! See the
 # contributor guidelines for rules on how to choose the correct
 # base branch.
-$ git checkout master  # Might be different for you
+(obspy_dev) $ git checkout master  # Might be different for you
 # Make a new branch with your changes.
-$ git checkout -b my-new-features  # Choose a sensible branch name!
+(obspy_dev) $ git checkout -b my-new-features  # Choose a sensible branch name!
+# Change into the conda env created for this purpose above (if it is not yet activated):
+#   "$ conda activate obspy_dev"
 # The `-e` will only copy a kind of symlink to the `site-packages`
 # directory of your activate Python installation. So any changes you
 # make to the code base will be reflected when you actually run ObsPy.
 # You'll have to rerun this command any time a C source code file or
 # entry points of the plugin system in `setup.py` were changed.
-$ pip install -v -e .
+(obspy_dev) $ pip install -v -e .
 ```
+
+##### Install a certain branch non-editable with pip
+
+Alternatively to the above, if there is no need to make trackable changes, there is also the option to install a certain branch of ObsPy in that environment (after the initial setup and then removal of the obspy package only shown above):
+
+```bash
+(obspy_dev) $ pip install https://github.com/obspy/obspy/archive/refs/heads/fix_resp_complex_uncertainties.zip
+```
+This example installs the branch of pull request #3412. To get that zip URL, on a pull request page on github, click on the head branch link (at the top: "<abc> wants to merge <x> commits into <base branch> from <head branch>") and on the following page of that branch click on "Code" and copy the link of the "Download Zip" button.
+
+N.b.: The version number can not be properly resolved for obspy when installing such a zip file, so conda will show something like "0.0.0-dev" as version number for your obspy installed version.
 
 ## Installation from source without Anaconda
 
