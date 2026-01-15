@@ -35,7 +35,7 @@ Please support the project by acknowledging the use of it. This helps us keep it
 You can also cite the used ObsPy version:<br>
 [DOIs for released ObsPy versions](https://zenodo.org/search?ln=en&p=obspy&sort=mostrecent) (e.g. for ObsPy 1.3.0: [10.5281/zenodo.6327346](http://dx.doi.org/10.5281/zenodo.6327346))
 
-<img src='https://github.com/user-attachments/assets/bde02dde-8644-4bcf-8f66-481edf108293' width='800'>
+<img src='https://github.com/user-attachments/assets/b7c52982-49fe-40ff-8cd3-a1201f3aadaf' width='800'>
 
 ## News
 
