@@ -27,6 +27,8 @@ Documentation and resources for this version can (as always) be found at: https:
 
 We officially support the following systems (meaning we test that they work with ObsPy; other versions - especially newer ones, might work, but we cannot guarantee that, upper boundary is basically versions available through `conda-forge` at time of release).
 
+We replaced pkg_resources with importlib for internal plugin handling (compatibility code included for Python 3.8/3.9)
+
 Python modules:
 
 * `Python`: 3.8, 3.9, 3.10, 3.11, 3.12, 3.13, 3.14
