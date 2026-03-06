@@ -46,6 +46,8 @@ Supported Operating Systems:
 
 See [test reports for version 1.5.0](https://tests.obspy.org/?version=1.5.0).
 
+⚠️ The next release will drop support for Python 3.8, 3.9 and 3.10.
+
 ---
 
 ### Updating ObsPy
