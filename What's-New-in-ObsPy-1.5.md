@@ -1,7 +1,7 @@
 ![Logo](https://user-images.githubusercontent.com/1842780/202715196-d358772e-533e-4fbb-9555-16e0d251d845.png)
 
 
-This document details significant new features and changes in ObsPy `1.5.0` (DOI for this version: `10.5281/zenodo.TODO`). The [Full Changelog](#full-changelog) at the end is more comprehensive. This release is based on around TODO commits of ca TODO individual contributors over the course of the last 1200 days since the last major release `1.4.0`.
+This document details significant new features and changes in ObsPy `1.5.0` (DOI for this version: `10.5281/zenodo.19005357`). The [Full Changelog](#full-changelog) at the end is more comprehensive. This release is based on around TODO commits of ca TODO individual contributors over the course of the last 1200 days since the last major release `1.4.0`.
 
 Documentation and resources for this version can (as always) be found at: https://docs.obspy.org
 
