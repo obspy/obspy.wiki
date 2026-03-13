@@ -89,17 +89,28 @@ $ conda update -c conda-forge obspy pytest pytest-json-report
 
 ### Notable Changes in IO modules
 
- * `io.TODO`: TODO
+ * read support added for `CSV`, `EVENTTXT`, `CSZ` and `CYBERSHAKE`
+ * add support for many newer `SCML` versions
+ * `io.mseed`:
+   * able to read files larger than 2 GB now
+   * massive speedup when only reading specific parts of files, using `read()` with kwargs `starttime` and/or `endtime` and setting `use_bisection=True`
+ * various other improvements and fixes across many I/O modules, see full changelog below
 
 ---
 
 ###  Notable Bug Fixes and Improvements 
 
 ##### Bugs
- * TODO
+
+ * many bug fixes, improvements to error messages and more, see full changelog for all details
 
 ##### Improvements
- * TODO
+
+ * major improvements in handling large MiniSEED files
+ * major speedups in core classes (`UTCDateTime`, `Trace`, ..)
+ * major speedups in `PPSD` processing
+ * new support for some file formats and improvements in many I/O modules
+ * many, many, many improvements across the board, see the full changelog for details
 
 ---
 
