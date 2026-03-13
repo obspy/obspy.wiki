@@ -51,13 +51,14 @@ See [test reports for version 1.5.0](https://tests.obspy.org/?version=1.5.0).
 
 ### Updating ObsPy
 
-Updating should be straight-forward. So depending on your installation do
+ObsPy releases are available as source distributions and binaries through [PyPi](https://pypi.org/project/obspy/) and [conda-forge](https://anaconda.org/conda-forge/obspy).
+
+Updating should be straight-forward. So depending on your installation do..
 
 ```bash
 # Generic Python
 #
-# For the first time we also have binary wheels for Linux and OSX so
-# this now also works without a compiler.
+# we have binary wheels on PyPi so in most cases this works without a compiler
 $ pip install -U obspy pytest pytest-json-report
 ```
 
