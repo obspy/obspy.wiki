@@ -43,6 +43,14 @@ More details on important news/announcement can be found on [our discourse forum
 
 Older News get archived in the [[News Archive|News-Archive]].
 
+#### [Mar 13 2026] Release of ObsPy 1.5.0
+
+This is a major release with new features, bug fixes, and general improvements and we recommend all users to update. Follow these link to learn more:
+
+* [[What's New in ObsPy 1.5|What's New in ObsPy 1.5]]
+* [Release Including Full Changelog](https://github.com/obspy/obspy/releases/tag/1.5.0)
+* [DOI: `10.5281/zenodo.19005357`](http://dx.doi.org/10.5281/zenodo.19005357)
+
 #### [April 30 2025] Release of ObsPy 1.4.2
 
 This is the second bugfix release in the 1.4.x release cycle. It does not change functionality/API. The main fix is adding compatibility with numpy versions 2.x and some few minor fixes.
@@ -50,14 +58,6 @@ This is the second bugfix release in the 1.4.x release cycle. It does not change
 We recommend all users to upgrade their installations. Please see the full changelog for all details:
 * [Release Including Full Changelog](https://github.com/obspy/obspy/releases/tag/1.4.2)
 * [DOI: `10.5281/zenodo.15309143`](http://dx.doi.org/10.5281/zenodo.15309143)
-
-#### [May 3 2024] Release of ObsPy 1.4.1
-
-This is the first bugfix release in the 1.4.x release cycle. It does not change functionality/API but fixes quite a number of bugs resulting in an overall more stable ObsPy package. It is planned to be the only bug fix release for 1.4.x as well as we plan to do the release of 1.5.0 as soon as possible and from thereon focus maintenance on the 1.5.x release cycle.
-
-We recommend all users to upgrade their installations. Please see the full changelog for all details:
-* [Release Including Full Changelog](https://github.com/obspy/obspy/releases/tag/1.4.1)
-* [DOI: `10.5281/zenodo.11093256`](http://dx.doi.org/10.5281/zenodo.11093256)
 
 #### [Jul 9 2020] ObsPy discourse has landed!
 
