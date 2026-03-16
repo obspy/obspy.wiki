@@ -3,7 +3,7 @@
 [![PyPI Version](https://img.shields.io/pypi/v/obspy.svg)](https://pypi.python.org/pypi/obspy)<br />
 [![Supported Python versions](https://img.shields.io/pypi/pyversions/obspy.svg)](https://pypi.python.org/pypi/obspy/)<br />
 [![Conda](https://img.shields.io/conda/dn/conda-forge/obspy?label=conda%20downloads)](https://anaconda.org/conda-forge/obspy)<br />
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15309143.svg)](https://doi.org/10.5281/zenodo.15309143)<br />
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19005357.svg)](https://doi.org/10.5281/zenodo.19005357)<br />
 [![Gitter](https://badges.gitter.im/JoinChat.svg)](https://gitter.im/obspy/obspy?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 [![LGPLv3](https://www.gnu.org/graphics/lgplv3-88x31.png)](https://www.gnu.org/licenses/lgpl.html)<br />
 [![Announcements Mailing List](https://img.shields.io/badge/mailing%20list-announcements-blue)](https://mail.python.org/mailman3/lists/obspy.python.org/)<br />
