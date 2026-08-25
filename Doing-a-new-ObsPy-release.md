@@ -1,5 +1,3 @@
-# Doing a New ObsPy Release
-
 Here's a short summary of how to do a new ObsPy release (and properly ;-).
 
 ### Make a `"Release X.X.X"` Issue on GitHub
