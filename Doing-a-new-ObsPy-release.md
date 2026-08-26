@@ -63,7 +63,7 @@ Once files are available on PyPi, you can update the conda-forge "obspy-feedstoc
 
 ```text
 #### Before release
-- [ ] **[X.Y.0 only]** Discuss planned release date and update minimum Python and dependency versions accordingly on `master` branch, compare [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html#drop-schedule) and [scipy supported versions](https://docs.scipy.org/doc/scipy/dev/toolchain.html#numpy) (see also [Python release schedule](https://devguide.python.org/versions/)) see #3570
+- [ ] **[X.Y.0 only]** Discuss planned release date and update minimum Python and dependency versions accordingly on `master` branch based on SPEC0 see #3570
 - [ ] `CHANGELOG.txt` complete, every entry references an issue/PR, `CONTRIBUTORS.txt` updated
 - [ ] deprecations scheduled for this version actually removed
 - [ ] [zenodo](https://zenodo.org/): reserve a DOI pre-release (DOI: **10.5281/zenodo....**) **or** change zenodo release workflow
