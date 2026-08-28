@@ -43,6 +43,15 @@ More details on important news/announcement can be found on [our discourse forum
 
 Older News get archived in the [[News Archive|News-Archive]].
 
+#### [Aug 28 2026] Release of ObsPy 1.5.1
+
+This is the first (and planned to be only) bugfix release in the 1.5.x release cycle. It does not add new features but includes bug fixes and fixes to be compatible with newer versions of some of our dependencies.
+
+We recommend all users to upgrade their installations. Please see the full changelog for all details:
+
+* [Release Including Full Changelog](https://github.com/obspy/obspy/releases/tag/1.5.1)
+* [DOI: `10.5281/zenodo.22108563`](http://dx.doi.org/10.5281/zenodo.22108563)
+
 #### [Mar 13 2026] Release of ObsPy 1.5.0
 
 This is a major release with new features, bug fixes, and general improvements and we recommend all users to update. Follow these link to learn more:
