@@ -1,5 +1,5 @@
 
-Feel free to [add your own project to the list](https://github.com/obspy/obspy/wiki/Home/_edit).
+Feel free to [add your own project to the list](https://github.com/obspy/obspy/wiki/Use-Cases---Applications-using-ObsPy/_edit).
 
    * [hvsrpy](https://github.com/jpvantassel/hvsrpy) -  Python package for horizontal-to-vertical spectral ratio processing.
    * [swprocess](https://github.com/jpvantassel/swprocess) - Python package for surface wave processing.
