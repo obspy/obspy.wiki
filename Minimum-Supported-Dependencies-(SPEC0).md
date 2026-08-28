@@ -23,4 +23,4 @@ SPEC0 will be applied when preparing a new major or minor release (1.x) but not 
 
 ## How?
 
-A helper script resides in /misc/scripts/spec0.py to check pypi version, release dates and compare them to a planned release date. 
+A helper script resides in [`/misc/scripts/spec0.py`](https://github.com/obspy/obspy/blob/master/misc/scripts/spec0.py) to check pypi version, release dates and compare them to a planned release date. 
