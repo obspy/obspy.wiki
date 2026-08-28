@@ -85,26 +85,19 @@ ObsPy is currently [running and tested](http://tests.obspy.org) on Linux, Window
 
 ObsPy runs on Python 3.7 and up. We recommend you use the latest version of python 3 if possible. 
 
-**For individual users we strongly recommend [[Installation via Anaconda|Installation via Anaconda]].**
+**For individual users we recommend [[Installation via Anaconda|Installation via Anaconda]].**
 
-System administrators can also install system packages (where available, see below).
 Detailed information on installing the latest stable version of ObsPy on various operating systems:
 
 * via [Anaconda](https://www.anaconda.com/products/individual), a scientific Python distribution (all systems) **(works without root access)**
   * [[normal installation via Anaconda installer|Installation via Anaconda]]
   * [[installation using bundled Anaconda installer|Installation via ObsPy-bundled Anaconda installer]] (might not always be available for latest obspy version)
-
-Other packaging efforts might or might not get updated alongside:
-
-* [[Debian/Ubuntu|Installation on Linux via Apt Repository]] via the package manager
-* [[Fedora/CentOS|Installation on Linux via RPM Repository]] via the package manager
-* Mac OS X via [[Homebrew|Installation on OS X using Homebrew]] or [[MacPorts|Installation on Mac OS X using Macports]]
-* Windows from a [[pre-build package (PyPI)|Installation on Windows using a pre-build package (PyPI)]] or from [[source|Installation on Windows From Source]]
-* [[FreeBSD|Installation on FreeBSD]] via the package manager
-* [[NetBSD|Installation on NetBSD]] via the package manager
 * via [[PyPi or from source|Installation via PyPi/from source]], applicable to Linux and OSX
+* Windows from a [[pre-build package (PyPI)|Installation on Windows using a pre-build package (PyPI)]] or from [[source|Installation on Windows From Source]]
+* Mac OS X via [[Homebrew|Installation on OS X using Homebrew]] or [[MacPorts|Installation on Mac OS X using Macports]]
 * into an existing [Antelope 5.4 on RHEL/CentOS 6](http://geoffdavis.github.io/blog/2014/08/11/installing-obspy-for-antelope-5-dot-4-on-rhel-slash-centos-6/)
-* for a reproducible installation mostly aimed at servers and clusters, have a look at the [Salt formula for ObsPy](https://github.com/obspy/obspy/tree/master/misc/installer/salt-formula)
+
+Other packaging efforts that likely are outdated are archived [[here|Legacy-Installation-Packaging-Instructions]].
 
 If you run into problems when following the above installation instructions, you can ask for help in our discourse: https://discourse.obspy.org/c/installation-issues/5
 
