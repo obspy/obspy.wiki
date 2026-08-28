@@ -1,4 +1,4 @@
-ObsPy commits to follow [SPEC0 ](https://scientific-python.org/specs/spec-0000/)for deciding on the supported dependencies versions for each future major or minor releases.
+ObsPy commits to follow [SPEC0 ](https://scientific-python.org/specs/spec-0000/)for deciding on the supported dependencies versions for each future major releases.
 
 ## What?
 
