@@ -233,6 +233,7 @@ General information on how to contribute to the project can be found [here](http
  * [Docs or it doesn't exist!](http://lukeplant.me.uk/blog/posts/docs-or-it-doesnt-exist/)
  * [[ObsPy Git Branching Model]]
  * [[Doing a new ObsPy release]]
+ * [[Minimum-Supported-Dependencies-(SPEC0)]]
  * [[Known Python issues]]
  * Performance Tips:
     * [Python](http://wiki.python.org/moin/PythonSpeed/PerformanceTips)
