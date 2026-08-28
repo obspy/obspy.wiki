@@ -83,7 +83,8 @@ st.plot()
 
 ObsPy is currently [running and tested](http://tests.obspy.org) on Linux, Windows and Mac OS X.
 
-ObsPy runs on Python 3.7 and up. We recommend you use the latest version of python 3 if possible. 
+Regarding dependencies, ObsPy follows [SPEC0](Minimum-Supported-Dependencies-(SPEC0)) for each major or minor release. This means, as of August 2026, the next release will support, e.g. Python 3.12 and up.
+In all cases, we recommend you use the latest version of python 3 if possible. 
 
 **For individual users we recommend [[Installation via Anaconda|Installation via Anaconda]].**
 
