@@ -43,6 +43,20 @@ More details on important news/announcement can be found on [our discourse forum
 
 Older News get archived in the [[News Archive|News-Archive]].
 
+#### [Nov 17 2026] Release of ObsPy 1.5.2
+
+This is the second bugfix release in the 1.5.x release cycle. It does not add new features but rather consists of a single important security fix.
+
+> [!CAUTION]
+> This is an extraordinary release. It fixes a **critical security vulnerability** that concerns reading waveform files from untrusted sources relying on file format autodetection (i.e. `obspy.read(...)` when the file format is not explicitly specified with `format='...'`). When faced with malicious files from an attacker it could lead to **execution of arbitrary code**.
+>
+> We urge everybody to consider **upgrading their installations immediately**.
+
+More detail information on this matter can be found [in this separate repository](https://github.com/obspy/obspy-pickle-vulnerability) and will be updated there if needed.
+
+* [Release Including Full Changelog](https://github.com/obspy/obspy/releases/tag/1.5.2)
+* [DOI: `10.5281/zenodo.24314001`](http://dx.doi.org/10.5281/zenodo.24314001)
+
 #### [Aug 28 2026] Release of ObsPy 1.5.1
 
 This is the first (and planned to be only) bugfix release in the 1.5.x release cycle. It does not add new features but includes bug fixes and fixes to be compatible with newer versions of some of our dependencies.
